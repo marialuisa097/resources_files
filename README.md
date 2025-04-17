@@ -17,5 +17,9 @@ Vous pouvez rentrer les flags dans le binaire `check_flags`.
 ```bash
 chmod +x check_flags
 ```
+## 📌 PREMIÈRE ÉTAPE
+Aller sur Ce repo :
+
+➡️ [https://github.com/Workshop-Git-Epitech/workshop_1](https://github.com/Workshop-Git-Epitech/workshop_1)
 
 ## Bon Workshop à vous ! 
