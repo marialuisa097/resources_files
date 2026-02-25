@@ -4,21 +4,22 @@
 
 Ce workshop est sous la forme d'un **CTF (Capture The Flag)**.
 
-Vous avez un total de **3 flags** à trouver, **1 pour chaque étape**.
-
 ---
 
 ## 📌 Validation des flags
 
-Vous pouvez rentrer les flags dans le binaire `check_flags`.
+Pour valider les flags, rendez vous sur :
+➡️ [https://ctf-workshop-git.epitech.eu/](https://ctf-workshop-git.epitech.eu/)
 
-⚠️ **N'oubliez pas de le rendre exécutable avant de l'utiliser** :
+Exéctutez les binaires de chaque repo (une fois le défi réussi) pour voir le flag s'afficher dans votre terminal.
+Rentrez le ensuite sur le site pour valider votre flag.
 
-```bash
-chmod +x check_flags
-```
 ## 📌 PREMIÈRE ÉTAPE
-Aller sur ce repo :
+Télécharger les dossiers de ce repo.
+
+## 📌 DEUXIÈME ÉTAPE
+
+Rendez vous sur ce repo et lisez le README.md :
 
 ➡️ [https://github.com/Workshop-Git-Epitech/workshop_1](https://github.com/Workshop-Git-Epitech/workshop_1)
 
