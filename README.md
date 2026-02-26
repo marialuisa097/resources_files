@@ -9,7 +9,7 @@ Ce workshop est sous la forme d'un **CTF (Capture The Flag)**.
 ## 📌 Validation des flags
 
 Pour valider les flags, rendez vous sur :
-➡️ [https://ctf-workshop-git.epitech.eu/](https://ctf-workshop-git.epitech.eu/)
+➡️ [https://workshop.pavel-dw.com/](https://workshop.pavel-dw.com/)
 
 Exéctutez les binaires de chaque repo (une fois le défi réussi) pour voir le flag s'afficher dans votre terminal.
 Rentrez le ensuite sur le site pour valider votre flag.
